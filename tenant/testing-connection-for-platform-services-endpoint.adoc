@@ -37,3 +37,6 @@ summary: 如果平台服務的連線已變更、您可以測試端點的連線�
 
 
 
+
+
+NOTE: 儲存 webhook 端點後，StorageGRID 會傳送下列測試訊息以驗證端點是否可達： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略這些測試訊息。

@@ -53,7 +53,7 @@ image:tenant_dashboard_endpoint_error.png["儀表板上的端點錯誤訊息"]
 
 您可以使用端點詳細資料頁面上的*上次錯誤*訊息來協助判斷造成錯誤的原因。有些錯誤可能需要您編輯端點才能解決問題。例如StorageGRID 、如果由於沒有正確的存取權限或存取金鑰已過期、所以無法存取目的地S3儲存區、就會發生CloudMirroring錯誤。訊息為「需要更新端點認證或目的地存取」、詳細資料為「 AccessDenied 」或「 InvalidAccessKeyId 」。
 
-如果您需要編輯端點來解決錯誤、請選取*測試並儲存變更*、以StorageGRID 驗證更新的端點、並確認可以使用目前的認證來達到該端點。端點的連線會從每個站台的一個節點驗證。
+如果您需要編輯端點以解決錯誤，選擇 *測試並儲存變更* 將使 StorageGRID 驗證更新後的端點，並確認可以使用目前憑證存取該端點。每個站台的一個節點都會驗證與端點的連線。此外，儲存 Webhook 端點後，StorageGRID 會傳送以下測試訊息以驗證端點是否可達： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略這些測試訊息。
 
 .步驟
 . 選取端點。

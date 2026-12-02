@@ -56,3 +56,6 @@ NOTE: 用戶端私密金鑰必須為OpenSSL加密格式或未加密的私密金�
 
 
 
+
+
+NOTE: 儲存 webhook 端點後，StorageGRID 會傳送下列測試訊息以驗證端點是否可達： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略這些測試訊息。

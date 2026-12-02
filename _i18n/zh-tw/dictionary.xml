@@ -943,7 +943,6 @@
   <block id="7cd7a1d78d9d5644bfd2cde135de4190" category="paragraph">視需要、您可以選擇停用軟體更新檢查。例如、如果您的系統沒有WAN存取、您應該停用檢查、以避免下載錯誤。</block>
   <block id="872af72841e06a4c81fd8db1cedad970" category="list-text">清除 * 檢查軟體更新 * 核取方塊。</block>
   <block id="c8a5df7ca9a1323633d53cbdd141a6a9" category="section-title">新增AutoSupport 其他的目的地</block>
-  <block id="38ffa9cd8d23557eb1b5ae63a12bde63" category="paragraph">啟用 AutoSupport 時、 heath 和 status 套件會傳送至技術支援。您可以為所有 AutoSupport 套件指定一個額外目的地。</block>
   <block id="66675066c97286adca2b43bb199956a5" category="inline-xref">指定 AutoSupport 套件的通訊協定</block>
   <block id="10a09231eaed6c17c069c0e201daa44d" category="paragraph">若要驗證或變更用於傳送 AutoSupport 套件的傳輸協定，請參閱的指示<block ref="94f51e1287d131055c6c2ad86ec09646" category="inline-xref-macro-rx"></block>。</block>
   <block id="5d74cbbe659ad74894c313fb5b1505a2" category="admonition">您無法使用 SMTP 傳輸協定將 AutoSupport 套件傳送至其他目的地。</block>
@@ -17316,7 +17315,6 @@
   <block id="b5b5e9c79aa3fcbe36899ca67e3a3535" category="paragraph">選擇*測試連線*會使StorageGRID Sexing驗證平台服務端點是否存在、以及是否能以目前的認證資料來連線。端點的連線會從每個站台的一個節點驗證。</block>
   <block id="24a432ad8d7e085a84332f726a615631" category="section-title">解決端點錯誤</block>
   <block id="fd2c9b9eb5bb9805f59b451727fbe821" category="paragraph">您可以使用端點詳細資料頁面上的*上次錯誤*訊息來協助判斷造成錯誤的原因。有些錯誤可能需要您編輯端點才能解決問題。例如StorageGRID 、如果由於沒有正確的存取權限或存取金鑰已過期、所以無法存取目的地S3儲存區、就會發生CloudMirroring錯誤。訊息為「需要更新端點認證或目的地存取」、詳細資料為「 AccessDenied 」或「 InvalidAccessKeyId 」。</block>
-  <block id="a7726c1313e56c1dfaede151b96dc7ba" category="paragraph">如果您需要編輯端點來解決錯誤、請選取*測試並儲存變更*、以StorageGRID 驗證更新的端點、並確認可以使用目前的認證來達到該端點。端點的連線會從每個站台的一個節點驗證。</block>
   <block id="f0cf5556706f0b04333f10689f2a03b0" category="list-text">在端點詳細資料頁面上、選取*組態*。</block>
   <block id="79abb6951aa7797f43f9decc47a369cb" category="list-text">視需要編輯端點組態。</block>
   <block id="b2d014899b71e474abc60f742e307824" category="section-title">權限不足的端點認證</block>
@@ -23965,4 +23963,6 @@
   <block id="63981efce677212da0fd4eb0b567b15d" category="sidebar">範例 9：暫停版本控制後刪除非目前版本與刪除標記</block>
   <block id="94e45950fc7164e33eb987ad6f8c2f3d" category="list-text"><block ref="94e45950fc7164e33eb987ad6f8c2f3d" category="inline-link-macro-rx"></block></block>
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">當您啟用 AutoSupport 時，健全狀況和狀態資料包會傳送給技術支援。您可以為所有 AutoSupport 資料包指定一個額外的目的地。</block>
+  <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">儲存 webhook 端點後，StorageGRID 會傳送下列測試訊息以驗證端點是否可達：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略這些測試訊息。</block>
+  <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">如果您需要編輯端點以解決錯誤，選擇 *測試並儲存變更* 將使 StorageGRID 驗證更新後的端點，並確認可以使用目前憑證存取該端點。每個站台的一個節點都會驗證與端點的連線。此外，儲存 Webhook 端點後，StorageGRID 會傳送以下測試訊息以驗證端點是否可達：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略這些測試訊息。</block>
 </blocks>
