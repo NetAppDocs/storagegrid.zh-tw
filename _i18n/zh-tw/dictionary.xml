@@ -19814,13 +19814,10 @@
   <block id="bca83d9b7fd483d2b31ea2e7214b98ac" category="paragraph">*注意：* us-east-1 的值將匹配在 us-east-1 區域建立的儲存桶中的物件以及未指定區域的儲存桶中的物件。看<block ref="e5c54d8846d021d334586cf482ada6b8" category="inline-link-macro-rx"></block> 。</block>
   <block id="912d112be77e3a707754192fe7021edf" category="admonition">僅元資料儲存節點不能分配儲存等級。有關詳細信息，請參閱<block ref="8e49185a846f0d976af4a2b64adfc64f" category="inline-link-macro-rx"></block> 。</block>
   <block id="7b8951835e96f38016e92b0aeaf3a23e" category="video-title">ILM 策略概述</block>
-  <block id="0d7e376400a0d8aade9d8bc6c81e1d13" category="paragraph">要啟動多個策略，您必須建立策略標籤並為每個標籤指派一個策略。您最多可以為網格建立 10 個策略標籤。</block>
   <block id="04d4ebbc79f7295128f39acdcf1ec105" category="admonition">當使用多個策略標籤時，如果租戶經常將策略標籤重新指派給儲存桶，則網格效能可能會受到影響。如果您有不受信任的租戶，請考慮僅使用預設策略標籤。</block>
   <block id="5babe2f47877fbc147c02124fab912d7" category="list-text">選擇*配置* &gt; *系統* &gt; *S3 物件鎖定*。</block>
   <block id="a516294ca97700614be5758a46f7a122" category="inline-link-macro">分支桶</block>
   <block id="9cf70325d498b88ecee626a90942e04e" category="paragraph">如果預設策略無法滿足您的儲存需求，您可以建立自己的規則和策略。看<block ref="5ac6e584006f202b247f942f347e42b2" category="inline-link-macro-rx"></block>和<block ref="ff256b0651fbb3c40dff0aba7e882bf9" category="inline-link-macro-rx"></block>。</block>
-  <block id="ec6393b9e4f4bb19ee96e0ec5dcadf33" category="inline-link-macro">最多可建立 10 個策略標籤</block>
-  <block id="82b3ed716136d6256ce8431c870928a9" category="admonition">你可以<block ref="82f4af3fc5906c0e47f3ee25cca87c63" category="inline-link-macro-rx"></block>為您的網格。</block>
   <block id="ee03459b1ca3ccb18efbcd4b518c556b" category="list-text">選擇*配置* &gt; *系統* &gt; *擦除編碼*。</block>
   <block id="8103bf48f083514a91359afa9bcf3346" category="inline-link-macro">了解如何建立 ILM 策略標籤</block>
   <block id="72857363af0a14a03ed2d580d4561894" category="paragraph"><block ref="72857363af0a14a03ed2d580d4561894" category="inline-link-macro-rx"></block></block>
@@ -23965,4 +23962,7 @@
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">當您啟用 AutoSupport 時，健全狀況和狀態資料包會傳送給技術支援。您可以為所有 AutoSupport 資料包指定一個額外的目的地。</block>
   <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">儲存 webhook 端點後，StorageGRID 會傳送下列測試訊息以驗證端點是否可達：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略這些測試訊息。</block>
   <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">如果您需要編輯端點以解決錯誤，選擇 *測試並儲存變更* 將使 StorageGRID 驗證更新後的端點，並確認可以使用目前憑證存取該端點。每個站台的一個節點都會驗證與端點的連線。此外，儲存 Webhook 端點後，StorageGRID 會傳送以下測試訊息以驗證端點是否可達：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略這些測試訊息。</block>
+  <block id="29e60a1b7761db4110c4d45ca9a40f4e" category="paragraph">要啟動多個原則，您必須建立原則標籤並為每個標籤指派一個原則。您的網格最多可以建立 40 個原則標籤。</block>
+  <block id="27aa139f80114d49bcf030c9f4465676" category="inline-link-macro">最多可建立 40 個原則標籤</block>
+  <block id="11374f7c5ecc01be1bef9c17e40786c6" category="admonition">您可以為您的網格 <block ref="c91cd15d465849db5f3c86c7e7d51fb4" category="inline-link-macro-rx"></block> 。</block>
 </blocks>
